@@ -16,7 +16,7 @@ require (
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/huh v0.8.0
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/getsentry/sentry-go v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/gofrs/flock v0.13.2
 	github.com/google/uuid v1.6.0
